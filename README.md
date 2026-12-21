@@ -121,6 +121,15 @@ Para mostrar **todo, por grupos, del más reciente al más antiguo** sin tener q
 
 Por defecto se usa la **fecha de grabación** de YouTube (*YouTube Studio → Detalles → Mostrar más → Fecha de grabación*) y, si no la tiene, la de publicación. Es la fecha que se muestra y con la que se ordena. Se puede cambiar en *Ajustes → Videoteca → Fecha de los vídeos*, y fijar a mano para un vídeo concreto en su ficha. Tras cambiar fechas en YouTube, pulsa **Sincronización completa**.
 
+## Miniaturas
+
+Si cambias la miniatura de un vídeo en YouTube Studio, la web la detecta sola (por defecto se comprueba cada 24 horas, sin gastar cuota de la API) aunque YouTube mantenga la misma dirección de la imagen. Para no esperar:
+
+- **Ajustes → Videoteca → Actualizar miniaturas desde YouTube** revisa todas, con barra de progreso y resumen.
+- En **Videoteca → Vídeos**, la acción **Actualizar miniatura desde YouTube** de cada fila, o la acción en lote **Actualizar miniaturas seleccionadas**.
+
+Las imágenes destacadas que pongas a mano están protegidas; en la ficha del vídeo puedes **restaurar la miniatura original de YouTube**. Las opciones están en *Ajustes → Videoteca → Sincronización de miniaturas*.
+
 ## Ajustar el diseño al tema
 
 Los estilos heredan la tipografía y los colores del tema. Para cambiar los colores (títulos, textos, fechas, acento, fondo de las tarjetas):
